@@ -1,6 +1,5 @@
 ### Hey, I'm Jonnie. Here's what you'll find here:
-- Julia stuff
-- <s>Other stuff</s>
+- Things
 
 <!--
 **jonniedie/jonniedie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
